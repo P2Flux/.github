@@ -6,9 +6,10 @@
 discussions.** A public report is a disclosure: it reaches everyone, including whoever would use it,
 before anything can be fixed.
 
-A dedicated private disclosure channel will be published here before public launch. Until it is in
-place, please use GitHub's private vulnerability reporting on the affected repository
-(**Security → Report a vulnerability**), which is not visible to anyone but the maintainers.
+Report privately to **security@p2flux.com** (the contact in
+[p2flux.com/.well-known/security.txt](https://p2flux.com/.well-known/security.txt)), or use GitHub's
+private vulnerability reporting on the affected repository (**Security → Report a vulnerability**),
+which is not visible to anyone but the maintainers.
 
 We would rather hear about something that turns out to be nothing than not hear about it.
 
